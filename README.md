@@ -28,3 +28,7 @@ The landing page embeds the Google Form provided for the Leadership Reset Intens
 - Client testimonials from Brandon Grell and Janet Blake
 - Nathan R. Mitchell headshot with Forbes Coaches Council badge
 - Expanded credibility line in the coach section
+
+## v4 design update
+- Reduced Hero section vertical padding for a tighter, more energetic first impression.
+- Added Lead Empowered blue accent `#2b6b99` strategically alongside the existing black and gold palette.
