@@ -23,3 +23,8 @@ You can change the Netlify site name later if you choose a custom domain.
 
 ## Application
 The landing page embeds the Google Form provided for the Leadership Reset Intensive application. The form is displayed directly on the page so prospects do not have to leave the site.
+
+## Added in this version
+- Client testimonials from Brandon Grell and Janet Blake
+- Nathan R. Mitchell headshot with Forbes Coaches Council badge
+- Expanded credibility line in the coach section
