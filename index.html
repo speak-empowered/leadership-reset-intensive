@@ -206,23 +206,32 @@
     </section>
 
     <section id="apply" class="application">
-      <div class="container application-grid">
-        <div>
-          <p class="eyebrow">READY TO RESET?</p>
-          <h2>You don't have to keep carrying the weight alone.</h2>
-          <p>Tell Nathan a little about your leadership challenges and what you hope to accomplish. He will review your application and follow up to explore whether the Intensive is the right fit.</p>
-          <p class="small">Because this is a highly personalized experience, only a limited number of clients are accepted each month.</p>
-        </div>
-
-        <div class="application-form"><p class="form-fallback">Prefer a separate window? <a href="https://docs.google.com/forms/d/e/1FAIpQLSeP8AugnyariGaemPM7L_eZdGC0QjniMbQ6sBoZ1WEFQsm-xQ/viewform" target="_blank" rel="noopener noreferrer">Open the application ↗</a></p><div class="google-form-wrap">
-          <iframe
-            src="https://docs.google.com/forms/d/e/1FAIpQLSeP8AugnyariGaemPM7L_eZdGC0QjniMbQ6sBoZ1WEFQsm-xQ/viewform?embedded=true"
-            title="Leadership Reset Intensive Application"
-            loading="lazy"
-            allow="fullscreen">
-            Loading application…
-          </iframe>
-        </div></div>
+      <div class="container narrow">
+        <p class="eyebrow">READY TO RESET?</p>
+        <h2>30-Day Leadership Reset Intensive™ Application</h2>
+        <p>Thank you for your interest in this focused, one-on-one leadership experience designed to help you regain clarity, strengthen your communication, and lead with greater confidence.</p>
+        <p>This intensive is intentionally limited to a small number of leaders each month to ensure every client receives a highly personalized experience and meaningful support throughout the engagement.</p>
+        <p>Over the course of 30 days, we'll work together to identify the leadership challenges holding you back, uncover opportunities for growth through the 5 Voices framework, and develop a practical Leadership Reset Roadmap that you can immediately apply to your team and organization.</p>
+        <p>Please take a few minutes to thoughtfully complete the questions below. Your responses will help me better understand your current leadership challenges, your goals, and whether the Leadership Reset Intensive is the right fit for your needs.</p>
+        <p>I appreciate your interest and look forward to learning more about your leadership journey.</p>
+        <p><strong>— Nathan R. Mitchell</strong><br>Founder, Lead Empowered LLC<br><em>Leadership Coach | Executive Advisor | Host of Lead Empowered TV | Forbes Coaches Council</em></p>
+        <form class="native-application" name="leadership-reset-application" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thank-you.html">
+          <input type="hidden" name="form-name" value="leadership-reset-application">
+          <p hidden><label>Leave this blank: <input name="bot-field"></label></p>
+          <p class="small">All fields are required. Please enter N/A if you have nothing additional to share.</p>
+          <label for="full-name">Full Name <span aria-hidden="true">*</span></label><input id="full-name" name="full-name" type="text" required autocomplete="name">
+<label for="contact">Email Address & Phone Number <span aria-hidden="true">*</span></label><input id="contact" name="contact" type="text" required>
+<label for="organization">Organization Name <span aria-hidden="true">*</span></label><input id="organization" name="organization" type="text" required autocomplete="organization">
+<label for="job-title">Job Title <span aria-hidden="true">*</span></label><input id="job-title" name="job-title" type="text" required autocomplete="organization-title">
+<fieldset><legend>Is this application for yourself, or someone on your team? <span aria-hidden="true">*</span></legend><label class="radio-option"><input type="radio" name="applicant" value="Myself" required> Myself</label><label class="radio-option"><input type="radio" name="applicant" value="Team Member" required> Team Member</label></fieldset>
+<label for="referral">How did you learn about the Leadership Reset Intensive? <span aria-hidden="true">*</span></label><input id="referral" name="referral" type="text" required>
+<label for="challenge">What's one leadership challenge you (or your team member) is currently facing? <span aria-hidden="true">*</span></label><textarea id="challenge" name="challenge" rows="4" required></textarea>
+<label for="goals">What are you hoping to gain or change through this 30-day experience? <span aria-hidden="true">*</span></label><textarea id="goals" name="goals" rows="4" required></textarea>
+<fieldset><legend>The investment is $1500. Are you prepared to make this financial commitment? <span aria-hidden="true">*</span></legend><label class="radio-option"><input type="radio" name="investment" value="Yes" required> Yes</label><label class="radio-option"><input type="radio" name="investment" value="No" required> No</label></fieldset>
+<label for="additional">Is there anything else you’d like us to know before reviewing this application? <span aria-hidden="true">*</span></label><textarea id="additional" name="additional" rows="4" required></textarea>
+          <button class="btn btn-primary" type="submit">Submit Application</button>
+          <p class="small">Your application will be reviewed to determine mutual fit.</p>
+        </form>
       </div>
     </section>
   </main>
