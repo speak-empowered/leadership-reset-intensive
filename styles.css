@@ -104,3 +104,52 @@
 .investment li:before{color:#2b6b99}
 .pills span:hover{border-color:#2b6b99;color:#2b6b99}
 .quote-mark{color:#2b6b99}
+
+
+/* Phase 1 — boutique executive visual system */
+:root{--brand:#2b6b99;--ink:#17232e;--gold:#947313;--paper:#f6f8fa;--line:#dce4ea;--radius:14px}
+body{color:var(--ink);line-height:1.65}
+.site-header{border-color:var(--line)}
+.nav-cta{border-color:var(--brand);color:var(--brand);border-radius:8px}
+.nav-cta:hover{background:var(--brand);color:#fff}
+.hero{background:linear-gradient(125deg,#fff 15%,#edf3f7 100%)}
+.hero h1,.pain h2,.contrast h2,.experience h2,.fit h2,.results h2,.about h2,.application h2,.testimonials h2{letter-spacing:-.035em}
+.eyebrow,.hero .eyebrow,.application .eyebrow,.testimonials .eyebrow{color:var(--brand);letter-spacing:.16em}
+h2 span{color:var(--brand)}
+.hero-card,.contrast,.investment{background:#172b3b}
+.hero-card{border-radius:var(--radius);box-shadow:0 18px 40px #172b3b20}
+.card-top,.contrast .eyebrow,.investment .eyebrow{color:#e5c66a}
+.gold-line{background:#d5ad2a}
+.btn{border-radius:8px;transition:background .18s ease,transform .18s ease}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:#205477}
+.investment .btn-primary{background:#e5c66a;color:#17232e}
+.investment .btn-primary:hover{background:#f0d788}
+.checklist p:before,.investment li:before{color:#e5c66a}
+.checklist p,.investment li{border-bottom-color:#ffffff26}
+.pain,.experience,.results,.about,.contrast,.fit,.testimonials,.investment,.application{padding-block:76px}
+.fit,.testimonials,.application{background:var(--paper)}
+.pain-grid{gap:16px;background:transparent;border:0}
+.pain-grid>div,.included,.testimonial{border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+.pain-grid>div{border-left:3px solid var(--brand)}
+.included,.testimonial{box-shadow:0 5px 18px #172b3b08}
+.num{display:inline-flex;align-items:center;justify-content:center;background:#eaf1f6;border-radius:7px;min-width:34px;height:30px}
+.quote-mark{color:var(--brand)}
+.testimonials h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(34px,4.5vw,50px);line-height:1.15;margin:0}
+.section-heading{margin-bottom:36px}
+.about-photo img,.google-form-wrap{border-radius:var(--radius)}
+.about a{color:var(--brand);text-underline-offset:3px}
+.pills span{border-color:var(--line);border-radius:7px}
+footer{border-color:var(--line)}
+a:focus-visible,button:focus-visible{outline:3px solid #b58c24;outline-offset:4px}
+section[id]{scroll-margin-top:100px}
+@media(max-width:800px){
+ .pain,.experience,.results,.about,.contrast,.fit,.testimonials,.investment,.application{padding-block:52px}
+ .brand img{width:min(250px,52vw)}
+ .nav{gap:12px}
+ .nav-cta{white-space:nowrap}
+ .hero-grid,.contrast-grid,.fit-grid,.about-grid,.application-grid,.investment-box{gap:28px}
+ .testimonial,.included,.pain-grid>div{padding:24px}
+ .hero-card{padding:30px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}.btn-primary:hover{transform:none}}
